@@ -1,5 +1,6 @@
 # === Data & Agent (user-managed) ===
-/data/
+/data/*
+!/data/README.md
 /.agent/
 /25mm/
 
